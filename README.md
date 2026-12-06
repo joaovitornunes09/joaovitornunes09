@@ -1,8 +1,8 @@
 <h1 align="center">Olá, eu sou o João Vitor 👋</h1>
 
 <p align="center">
-  <b>Desenvolvedor Full Stack</b> · Fortaleza/CE, Brasil<br/>
-  APIs REST, aplicações web modernas e interfaces responsivas, do banco de dados ao front-end.
+  <b>Desenvolvedor Full Stack Pleno</b> · Fortaleza/CE, Brasil<br/>
+  PHP · Laravel · Node.js · Vue.js · React · TypeScript · Docker
 </p>
 
 <p align="center">
@@ -15,16 +15,34 @@
 
 ### 🧑‍💻 Sobre mim
 
-- Desenvolvo aplicações **full stack** com foco em código limpo, tipagem forte e boa experiência do usuário.
-- No back-end trabalho com **Node.js (Fastify/Express)**, **PHP (Laravel)** e **Ruby on Rails**.
-- No front-end trabalho com **React** e **Vue.js 3**, usando **TypeScript** e **Tailwind CSS**.
-- Sempre estudando arquitetura de software, testes e boas práticas de APIs.
+Desenvolvedor Full Stack com experiência em **sistemas de larga escala para o setor público**, atuando do back-end à infraestrutura. Trabalho principalmente com **PHP/Laravel** e **JavaScript/TypeScript (Node.js, Vue.js, React)**, além de configurar e manter ambientes de desenvolvimento, homologação e produção com **Docker**, **Apache**, **Redis** e **CI/CD**.
+
+- 🎓 Formado em **Análise e Desenvolvimento de Sistemas** (Unifanor, 2025)
+- 🌎 Inglês intermediário · Espanhol básico
+- 📫 Aberto a novas oportunidades e projetos
+
+### 💼 Experiência
+
+**Fábrica Info** — Desenvolvedor Full Stack Pleno · _2022 – atual_<br/>
+Desenvolvimento e manutenção de sistemas usados por órgãos públicos do Ceará:
+- **Portal Eusébio** — portal de atendimento online da Prefeitura do Eusébio; atuei desde o início do projeto em telas, endpoints e na criação dos ambientes.
+- **Pátios AMC e Detran** — gestão de reboques dos pátios da AMC e do Detran em Fortaleza.
+- **Central AMC e WS App AMC** — portal de atendimento e webservice do aplicativo AMC Móvel.
+- **Dívida Ativa** — gestão de multas, devedores e CDAs no estado do Ceará.
+- **Zona Azul** — estacionamento rotativo e webservice para venda e ativação de cartões.
+- **WS Boletos** — geração e processamento de boletos para pagamento de multas.
+
+Foco em novas funcionalidades, otimização de contêineres Docker, caching com Redis, logging e deploy automático.
+
+**A4PM** — Desenvolvedor Full Stack · _Remoto_<br/>
+Sistemas para os setores de educação e saúde com Vue.js 2/3, Node.js, TypeScript, MySQL, Redis, Docker e Microsoft Azure.
 
 ### 🛠️ Tecnologias
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=ts,js,nodejs,react,vue,tailwind,html,css&perline=8" alt="Front-end e linguagens"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=php,laravel,ruby,rails,postgres,mysql,mongodb,docker,git&perline=9" alt="Back-end e ferramentas"/>
+  <img src="https://skillicons.dev/icons?i=html,css,js,ts,jquery,vue,nuxtjs,react,nextjs,tailwind&perline=10" alt="Front-end"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,postgres,mysql,mongodb,redis&perline=10" alt="Back-end e bancos de dados"/><br/><br/>
+  <img src="https://skillicons.dev/icons?i=docker,azure,git,github,gitlab,bitbucket,jira,linux&perline=10" alt="DevOps e ferramentas"/>
 </p>
 
 ### 🚀 Projetos em destaque
