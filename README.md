@@ -42,7 +42,7 @@ Sistemas para os setores de educação e saúde com Vue.js 2/3, Node.js, TypeScr
 <p align="center">
   <img src="https://skillicons.dev/icons?i=html,css,js,ts,jquery,vue,nuxtjs,react,nextjs,tailwind&perline=10" alt="Front-end"/><br/><br/>
   <img src="https://skillicons.dev/icons?i=php,laravel,nodejs,express,postgres,mysql,mongodb,redis&perline=10" alt="Back-end e bancos de dados"/><br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,azure,git,github,gitlab,bitbucket,jira,linux&perline=10" alt="DevOps e ferramentas"/>
+  <img src="https://skillicons.dev/icons?i=docker,azure,git,github,gitlab,bitbucket,linux&perline=10" alt="DevOps e ferramentas"/>
 </p>
 
 ### 🚀 Projetos em destaque
